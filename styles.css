@@ -552,37 +552,37 @@ footer {
   aspect-ratio: 1 / 1.02;
   border-radius: var(--radius-sm);
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(6, 226, 236, 0.18);
   box-shadow:
-    0 28px 80px rgba(0, 0, 0, 0.72),
-    0 0 60px rgba(6, 226, 236, 0.16);
+    0 28px 80px rgba(0, 0, 0, 0.78),
+    0 0 65px rgba(6, 226, 236, 0.14);
   z-index: 1;
   transition: transform 0.35s ease-out, box-shadow 0.35s ease-out;
 }
 
 .portrait-frame:hover {
   box-shadow:
-    0 32px 90px rgba(0, 0, 0, 0.8),
-    0 0 75px rgba(6, 226, 236, 0.25);
+    0 32px 90px rgba(0, 0, 0, 0.85),
+    0 0 80px rgba(6, 226, 236, 0.22);
 }
 
 .portrait-backdrop {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 50% 42%, #24e5f5 0%, #00a9be 48%, #024a59 86%, #012731 100%);
+    radial-gradient(circle at 36% 38%, #16c4d6 0%, #047b8e 46%, #02313b 82%, #03090c 100%);
 }
 
-/* Subtle studio diagonal highlight inside the frame */
+/* Subtle studio directional highlight inside the frame */
 .portrait-backdrop::after {
   content: '';
   position: absolute;
   inset: 0;
   background: linear-gradient(
-    135deg,
-    rgba(255, 255, 255, 0.16) 0%,
-    rgba(255, 255, 255, 0) 45%,
-    rgba(0, 12, 16, 0.35) 100%
+    130deg,
+    rgba(36, 232, 248, 0.18) 0%,
+    rgba(255, 255, 255, 0) 42%,
+    rgba(2, 7, 9, 0.55) 100%
   );
 }
 
@@ -593,18 +593,17 @@ footer {
   height: 100%;
   object-fit: cover;
   object-position: center top;
-  filter: contrast(1.04) saturate(1.03) drop-shadow(0 14px 28px rgba(0, 22, 28, 0.55));
+  filter: contrast(1.03) saturate(0.96) brightness(0.97) drop-shadow(0 18px 34px rgba(1, 14, 18, 0.65));
 }
 
 .portrait-vignette {
   position: absolute;
   inset: 0;
   z-index: 3;
-  background: linear-gradient(
-    to top,
-    rgba(2, 12, 15, 0.72) 0%,
-    rgba(2, 12, 15, 0) 34%
-  );
+  background:
+    linear-gradient(125deg, rgba(6, 226, 236, 0.14) 0%, rgba(6, 226, 236, 0) 46%),
+    radial-gradient(ellipse at 50% 42%, transparent 50%, rgba(3, 7, 9, 0.58) 100%),
+    linear-gradient(to top, rgba(3, 5, 6, 0.92) 0%, rgba(3, 5, 6, 0.38) 18%, rgba(3, 5, 6, 0) 44%);
   pointer-events: none;
 }
 
