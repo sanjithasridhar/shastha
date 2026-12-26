@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shastha Gowda K.C. — AI &amp; Data Science Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Shastha Gowda K.C. — Computer Science & Engineering student specializing in Data Science, AI, Machine Learning, and Full-Stack Development."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Atmospheric Cyan Light Beams & Background Texture -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="beam beam-primary"></div>
+    <div class="beam beam-secondary"></div>
+    <div class="beam beam-glow-right"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Shastha Gowda K.C. Home">
+        <span class="brand-dot"></span>
+        <span class="brand-text">Shastha<span class="brand-muted">.ai</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#credentials" class="nav-link">Credentials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="Shastha_Gowda_KC_Resume.docx" download class="btn btn-ghost-sm">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Resume
+        </a>
+        <a href="#contact" class="btn btn-cyan-sm">Start A Project</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#credentials" class="mobile-link">Credentials</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="Shastha_Gowda_KC_Resume.docx" download class="mobile-link accent">Download Resume</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Available For Projects &amp; AI Roles</span>
+          </div>
+
+          <p class="hero-eyebrow">SHASTHA GOWDA K.C. · B.E. CSE (DATA SCIENCE &amp; AI)</p>
+
+          <h1 class="hero-title">
+            <span class="title-bright">AI &amp; Data Science</span>
+            <span class="title-muted">Engineer &amp; Builder</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Building practical, accessible AI experiences—from health risk screening and
+            multilingual emergency chatbots to full-stack ML applications using Python,
+            Vertex AI, OpenAI, and React.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#contact" class="btn btn-primary">
+              Start A Project
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="#projects" class="btn btn-secondary">View My Work</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">8.7<small>/10</small></span>
+              <span class="metric-label">B.E. CSE CGPA</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">92%</span>
+              <span class="metric-label">FemiShield Accuracy</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">5+</span>
+              <span class="metric-label">Hackathons &amp; Selections</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-aura" aria-hidden="true"></div>
+          <div class="portrait-frame" id="portraitFrame">
+            <div class="portrait-backdrop" aria-hidden="true"></div>
+            <img
+              src="assets/shastha-portrait.png"
+              alt="Shastha Gowda K.C. studio portrait"
+              class="portrait-img"
+              loading="eager"
+            />
+            <div class="portrait-vignette" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Education Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / PROFILE</span>
+          <h2 class="section-title">
+            Turning <span class="title-muted">Data &amp; AI</span> into Accessible Products
+          </h2>
+        </div>
+
+        <div class="about-bento">
+          <article class="glass-card about-bio reveal">
+            <div class="card-top-row">
+              <span class="card-kicker">WHO I AM</span>
+              <span class="chip-outline">Seeking Entry-Level Data Science / AI Role</span>
+            </div>
+            <p class="lead-text">
+              I am a fourth-year Computer Science and Engineering student specializing in
+              <strong>Data Science and Artificial Intelligence</strong>, grounded in Python,
+              statistics, probability, linear algebra, and data analysis.
+            </p>
+            <p class="body-text">
+              I enjoy bridging intelligent models with real-world usability—building full-stack
+              AI applications with <strong>OpenAI, Google Cloud, Vertex AI, and agent-based frameworks</strong>,
+              as well as Flask, Scikit-learn, React.js, and REST APIs. From health risk screening
+              for women to multilingual crisis assistance and wearable accessibility concepts, my focus
+              is creating technology that is practical, empathetic, and impactful.
+            </p>
+            <div class="focus-pills">
+              <span class="focus-pill">HealthTech AI</span>
+              <span class="focus-pill">Multilingual NLP</span>
+              <span class="focus-pill">Agentic Workflows</span>
+              <span class="focus-pill">Full-Stack ML</span>
+            </div>
+          </article>
+
+          <div class="about-side-stack">
+            <article class="glass-card education-card reveal">
+              <span class="card-kicker">EDUCATION</span>
+              <h3 class="edu-degree">B.E. in Computer Science &amp; Engineering</h3>
+              <p class="edu-school">Don Bosco Institute of Technology, Bangalore</p>
+              <div class="edu-meta">
+                <span class="edu-badge">2023 – 2027</span>
+                <span class="edu-cgpa">CGPA: <strong>8.7 / 10</strong></span>
+              </div>
+            </article>
+
+            <article class="glass-card quick-connect-card reveal">
+              <span class="card-kicker">DIRECT DETAILS</span>
+              <div class="detail-list">
+                <div class="detail-row">
+                  <span class="detail-key">Email</span>
+                  <button class="copy-btn" data-copy="shasthagowdakc14@gmail.com" title="Copy email">
+                    <span>shasthagowdakc14@gmail.com</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                  </button>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-key">Phone</span>
+                  <button class="copy-btn" data-copy="+91-8217259939" title="Copy phone number">
+                    <span>+91-8217259939</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                  </button>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-key">Handle</span>
+                  <button class="copy-btn" data-copy="shasthagowdakc14" title="Copy handle">
+                    <span>@shasthagowdakc14</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-tag">02 / SELECTED WORK</span>
+            <h2 class="section-title">
+              Featured <span class="title-muted">Projects</span>
+            </h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-pill active" data-filter="all" role="tab" aria-selected="true">All (4)</button>
+            <button class="filter-pill" data-filter="ai" role="tab" aria-selected="false">AI / ML</button>
+            <button class="filter-pill" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
+            <button class="filter-pill" data-filter="ideathon" role="tab" aria-selected="false">Ideathon</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="glass-card project-card reveal" data-category="ai fullstack" data-project="femishield">
+            <div class="project-visual viz-femishield">
+              <div class="viz-glow"></div>
+              <div class="viz-ui-mock">
+                <div class="mock-header">
+                  <span class="mock-dot"></span>
+                  <span class="mock-title">FemiShield Diagnostics</span>
+                  <span class="mock-badge">92% Accuracy</span>
+                </div>
+                <div class="mock-bars">
+                  <div class="mock-bar"><span style="width: 92%"></span></div>
+                  <div class="mock-bar"><span style="width: 78%"></span></div>
+                  <div class="mock-bar"><span style="width: 85%"></span></div>
+                </div>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-domain">HealthTech &amp; Machine Learning</span>
+              </div>
+              <h3 class="project-title">FemiShield: AI-Based Health Screening Web App</h3>
+              <p class="project-desc">
+                Full-stack Flask web application for PCOS/PCOD and breast cancer risk screening
+                from health and symptom data, achieving 92% accuracy on 36 records using Scikit-learn.
+              </p>
+              <div class="tech-tags">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>Scikit-learn</span>
+                <span>HTML</span>
+                <span>CSS</span>
+              </div>
+              <button class="project-inspect-btn" type="button" data-open-project="femishield">
+                View Case Overview
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="glass-card project-card reveal" data-category="ai fullstack" data-project="refugee">
+            <div class="project-visual viz-refugee">
+              <div class="viz-glow"></div>
+              <div class="viz-ui-mock">
+                <div class="mock-header">
+                  <span class="mock-dot"></span>
+                  <span class="mock-title">Crisis Intent Router</span>
+                  <span class="mock-badge">Multilingual</span>
+                </div>
+                <div class="mock-chat">
+                  <div class="chat-bubble incoming">Emergency shelter &amp; medical query...</div>
+                  <div class="chat-bubble outgoing">Intent: Urgent Aid → Routed</div>
+                </div>
+              </div>
+              <span class="project-year">2024</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-domain">Humanitarian NLP &amp; Routing</span>
+              </div>
+              <h3 class="project-title">AI-Based Refugee Assistance System</h3>
+              <p class="project-desc">
+                Multilingual chatbot built for refugee support and emergency-related queries,
+                featuring real-time emergency-intent detection and automated backend response routing.
+              </p>
+              <div class="tech-tags">
+                <span>Python</span>
+                <span>Flask / Node.js</span>
+                <span>Machine Learning</span>
+              </div>
+              <button class="project-inspect-btn" type="button" data-open-project="refugee">
+                View Case Overview
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="glass-card project-card reveal" data-category="ai fullstack" data-project="artisan">
+            <div class="project-visual viz-artisan">
+              <div class="viz-glow"></div>
+              <div class="viz-ui-mock">
+                <div class="mock-header">
+                  <span class="mock-dot"></span>
+                  <span class="mock-title">Artisan Commerce API</span>
+                  <span class="mock-badge">RESTful</span>
+                </div>
+                <div class="mock-grid-tiles">
+                  <div class="tile">React UI</div>
+                  <div class="tile accent">AI Match</div>
+                  <div class="tile">REST API</div>
+                </div>
+              </div>
+              <span class="project-year">Full-Stack</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-domain">AI Commerce Platform</span>
+              </div>
+              <h3 class="project-title">AI Marketplace for Local Artisans</h3>
+              <p class="project-desc">
+                Developed the React.js front end for an AI-powered marketplace empowering local artisans,
+                paired with a custom REST API backend connecting user interfaces with application services.
+              </p>
+              <div class="tech-tags">
+                <span>React.js</span>
+                <span>REST APIs</span>
+                <span>Frontend Architecture</span>
+              </div>
+              <button class="project-inspect-btn" type="button" data-open-project="artisan">
+                View Case Overview
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="glass-card project-card reveal" data-category="ideathon" data-project="smartspecs">
+            <div class="project-visual viz-specs">
+              <div class="viz-glow"></div>
+              <div class="viz-ui-mock">
+                <div class="mock-header">
+                  <span class="mock-dot"></span>
+                  <span class="mock-title">Smart Specs HUD</span>
+                  <span class="mock-badge">OLED Concept</span>
+                </div>
+                <div class="mock-hud-caption">
+                  <span class="hud-wave">)))</span>
+                  <span class="hud-text">“Live conversation caption...”</span>
+                </div>
+              </div>
+              <span class="project-year">Ideathon</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-domain">Assistive Wearable Hardware Concept</span>
+              </div>
+              <h3 class="project-title">Smart Specs: Live Captioning Glasses for Deaf Users</h3>
+              <p class="project-desc">
+                Assistive wearable concept enabling deaf users to follow live conversations through
+                audio sensors capturing speech and compact OLED displays rendering real-time text captions.
+              </p>
+              <div class="tech-tags">
+                <span>Audio Sensors</span>
+                <span>OLED Display</span>
+                <span>Accessibility Design</span>
+              </div>
+              <button class="project-inspect-btn" type="button" data-open-project="smartspecs">
+                View Case Overview
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Matrix Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / CAPABILITIES</span>
+          <h2 class="section-title">
+            Technical <span class="title-muted">Stack &amp; Foundations</span>
+          </h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="glass-card skill-card reveal">
+            <div class="skill-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"></path>
+                <path d="M4 14a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-2z"></path>
+              </svg>
+            </div>
+            <h3>AI &amp; Cloud</h3>
+            <p class="skill-summary">Designing intelligent workflows, LLM integrations, and cloud-backed ML systems.</p>
+            <div class="skill-pills">
+              <span>Machine Learning</span>
+              <span>Deep Learning</span>
+              <span>Prompt Design</span>
+              <span>OpenAI</span>
+              <span>Vertex AI</span>
+              <span>Google Cloud</span>
+              <span>Agent Frameworks</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Languages</h3>
+            <p class="skill-summary">Clean, structured programming across data pipelines, backend services, and UI markup.</p>
+            <div class="skill-pills">
+              <span>Python</span>
+              <span>Java</span>
+              <span>C</span>
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3>Libraries &amp; Frameworks</h3>
+            <p class="skill-summary">Building end-to-end ML APIs and responsive modern web interfaces.</p>
+            <div class="skill-pills">
+              <span>Scikit-learn</span>
+              <span>Flask</span>
+              <span>React.js</span>
+              <span>REST APIs</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3>Core Foundations</h3>
+            <p class="skill-summary">Mathematical and algorithmic rigor powering model intuition and analysis.</p>
+            <div class="skill-pills">
+              <span>Data Structures (Java)</span>
+              <span>Data Analysis</span>
+              <span>Statistics</span>
+              <span>Probability</span>
+              <span>Linear Algebra</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Certifications Section -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / CREDENTIALS</span>
+          <h2 class="section-title">
+            Hackathons &amp; <span class="title-muted">Certifications</span>
+          </h2>
+        </div>
+
+        <div class="credentials-grid">
+          <!-- Achievements -->
+          <div class="glass-card cred-panel reveal">
+            <div class="cred-header">
+              <span class="card-kicker">ACHIEVEMENTS &amp; PROGRAMS</span>
+              <span class="cred-count">05 Milestones</span>
+            </div>
+            <ul class="timeline-list">
+              <li class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div>
+                  <h4>Selected Participant – Infosys Springboard iAccelerate Women's Hackathon</h4>
+                  <p>Selected to compete and build innovative solutions in Infosys Springboard's accelerator hackathon.</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div>
+                  <h4>Mentee – Infosys Pragati Path to Future</h4>
+                  <p>Selected mentee in Infosys's career-readiness and engineering mentorship cohort.</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div>
+                  <h4>Participant – Google Girl Hackathon</h4>
+                  <p>Applied algorithmic problem-solving and engineering design in Google's national hackathon.</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div>
+                  <h4>Participant – Google Gen AI Hackathon</h4>
+                  <p>Prototyped practical generative AI workflows and prompt-driven experiences.</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div>
+                  <h4>Selected Participant – Flipkart Grid 7.0</h4>
+                  <p>Selected participant in Flipkart's flagship engineering and tech challenge.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Certifications -->
+          <div class="glass-card cred-panel reveal">
+            <div class="cred-header">
+              <span class="card-kicker">CERTIFICATIONS</span>
+              <span class="cred-count">05 Verified</span>
+            </div>
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-icon">G</div>
+                <div class="cert-info">
+                  <h4>Google GenAI Academy Certification</h4>
+                  <span>Generative AI &amp; Cloud Foundations</span>
+                </div>
+                <span class="cert-badge">GenAI</span>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon">AI</div>
+                <div class="cert-info">
+                  <h4>Principles of Generative AI</h4>
+                  <span>LLM Concepts &amp; Prompting</span>
+                </div>
+                <span class="cert-badge">AI</span>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon">ML</div>
+                <div class="cert-info">
+                  <h4>Artificial Intelligence Primer Certification</h4>
+                  <span>Core AI Systems &amp; Reasoning</span>
+                </div>
+                <span class="cert-badge">Primer</span>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon">DS</div>
+                <div class="cert-info">
+                  <h4>Data Science Foundation Certification</h4>
+                  <span>Statistics, Modeling &amp; Analysis</span>
+                </div>
+                <span class="cert-badge">Data</span>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon">Jv</div>
+                <div class="cert-info">
+                  <h4>Java Foundation Certificate</h4>
+                  <span>Object-Oriented &amp; Data Structures</span>
+                </div>
+                <span class="cert-badge">Code</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Start A Project Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="glass-card contact-wrapper reveal">
+          <div class="contact-left">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Open to Entry-Level Data Science &amp; AI Roles</span>
+            </div>
+            <h2 class="contact-title">
+              Let's Build Something <span class="title-muted">Impactful Together</span>
+            </h2>
+            <p class="body-text">
+              Whether you're hiring for a Data Science / AI engineering role, collaborating on
+              a hackathon, or building an AI-powered web product—I'd love to connect.
+            </p>
+
+            <div class="contact-cards">
+              <a href="mailto:shasthagowdakc14@gmail.com" class="contact-mini-card">
+                <span class="mini-label">Email</span>
+                <span class="mini-value">shasthagowdakc14@gmail.com</span>
+              </a>
+              <a href="tel:+918217259939" class="contact-mini-card">
+                <span class="mini-label">Phone</span>
+                <span class="mini-value">+91-8217259939</span>
+              </a>
+              <button type="button" class="contact-mini-card copy-btn-card" data-copy="shasthagowdakc14">
+                <span class="mini-label">Handle (Click to Copy)</span>
+                <span class="mini-value">@shasthagowdakc14</span>
+              </button>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Email Address</label>
+              <input type="email" id="senderEmail" name="email" placeholder="jane@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="projectTopic">Topic / Opportunity</label>
+              <select id="projectTopic" name="topic">
+                <option value="Entry-Level Data Science / AI Role">Entry-Level Data Science / AI Role</option>
+                <option value="AI / Full-Stack Project Collaboration">AI / Full-Stack Project Collaboration</option>
+                <option value="Hackathon / Mentorship Inquiry">Hackathon / Mentorship Inquiry</option>
+                <option value="General Hello">General Hello</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Tell me about the role, project, or idea..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message via Email
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-dot"></span>
+        <span>Shastha Gowda K.C.</span>
+      </div>
+      <p class="footer-note">
+        B.E. Computer Science &amp; Engineering (2023–2027) · Don Bosco Institute of Technology, Bangalore
+      </p>
+      <a href="#hero" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+      <span class="section-tag" id="modalTag">PROJECT</span>
+      <h3 class="modal-title" id="modalTitle">Project Title</h3>
+      <p class="modal-subtitle" id="modalSubtitle"></p>
+
+      <div class="modal-section">
+        <h4>Key Highlights &amp; Implementation</h4>
+        <ul id="modalBullets" class="modal-bullets"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h4>Tech Stack</h4>
+        <div id="modalTags" class="tech-tags"></div>
+      </div>
+
+      <div class="modal-actions">
+        <a href="#contact" class="btn btn-primary" id="modalDiscussBtn">Discuss This Project</a>
+        <button type="button" class="btn btn-secondary" id="modalDismissBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
